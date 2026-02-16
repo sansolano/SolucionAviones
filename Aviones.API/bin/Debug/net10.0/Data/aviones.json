@@ -1,0 +1,302 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Boeing 737",
+    "Modelo": "2015",
+    "Estado": 1
+  },
+  {
+    "Id": 2,
+    "Nombre": "Boeing 747",
+    "Modelo": "2018",
+    "Estado": 1
+  },
+  {
+    "Id": 3,
+    "Nombre": "Boeing 777",
+    "Modelo": "2020",
+    "Estado": 1
+  },
+  {
+    "Id": 4,
+    "Nombre": "Boeing 787 Dreamliner",
+    "Modelo": "2019",
+    "Estado": 1
+  },
+  {
+    "Id": 5,
+    "Nombre": "Boeing 767",
+    "Modelo": "2012",
+    "Estado": 1
+  },
+  {
+    "Id": 6,
+    "Nombre": "Boeing 757",
+    "Modelo": "2010",
+    "Estado": 1
+  },
+  {
+    "Id": 7,
+    "Nombre": "Airbus A320",
+    "Modelo": "2017",
+    "Estado": 1
+  },
+  {
+    "Id": 8,
+    "Nombre": "Airbus A321",
+    "Modelo": "2018",
+    "Estado": 1
+  },
+  {
+    "Id": 9,
+    "Nombre": "Airbus A330",
+    "Modelo": "2016",
+    "Estado": 1
+  },
+  {
+    "Id": 10,
+    "Nombre": "Airbus A340",
+    "Modelo": "2011",
+    "Estado": 1
+  },
+  {
+    "Id": 11,
+    "Nombre": "Airbus A350",
+    "Modelo": "2021",
+    "Estado": 1
+  },
+  {
+    "Id": 12,
+    "Nombre": "Airbus A380",
+    "Modelo": "2019",
+    "Estado": 1
+  },
+  {
+    "Id": 13,
+    "Nombre": "Airbus A220",
+    "Modelo": "2022",
+    "Estado": 1
+  },
+  {
+    "Id": 14,
+    "Nombre": "Embraer E175",
+    "Modelo": "2016",
+    "Estado": 1
+  },
+  {
+    "Id": 15,
+    "Nombre": "Embraer E190",
+    "Modelo": "2017",
+    "Estado": 1
+  },
+  {
+    "Id": 16,
+    "Nombre": "Embraer E195",
+    "Modelo": "2018",
+    "Estado": 1
+  },
+  {
+    "Id": 17,
+    "Nombre": "Bombardier CRJ-900",
+    "Modelo": "2014",
+    "Estado": 1
+  },
+  {
+    "Id": 18,
+    "Nombre": "Bombardier CRJ-700",
+    "Modelo": "2013",
+    "Estado": 1
+  },
+  {
+    "Id": 19,
+    "Nombre": "Bombardier Q400",
+    "Modelo": "2015",
+    "Estado": 1
+  },
+  {
+    "Id": 20,
+    "Nombre": "ATR 72",
+    "Modelo": "2016",
+    "Estado": 1
+  },
+  {
+    "Id": 21,
+    "Nombre": "ATR 42",
+    "Modelo": "2014",
+    "Estado": 1
+  },
+  {
+    "Id": 22,
+    "Nombre": "Cessna 172",
+    "Modelo": "2013",
+    "Estado": 1
+  },
+  {
+    "Id": 23,
+    "Nombre": "Cessna Citation XLS",
+    "Modelo": "2017",
+    "Estado": 1
+  },
+  {
+    "Id": 24,
+    "Nombre": "Piper PA-28",
+    "Modelo": "2011",
+    "Estado": 1
+  },
+  {
+    "Id": 25,
+    "Nombre": "Piper PA-44",
+    "Modelo": "2012",
+    "Estado": 1
+  },
+  {
+    "Id": 26,
+    "Nombre": "Beechcraft King Air 350",
+    "Modelo": "2018",
+    "Estado": 1
+  },
+  {
+    "Id": 27,
+    "Nombre": "Beechcraft Bonanza G36",
+    "Modelo": "2019",
+    "Estado": 1
+  },
+  {
+    "Id": 28,
+    "Nombre": "Gulfstream G550",
+    "Modelo": "2016",
+    "Estado": 1
+  },
+  {
+    "Id": 29,
+    "Nombre": "Gulfstream G650",
+    "Modelo": "2020",
+    "Estado": 1
+  },
+  {
+    "Id": 30,
+    "Nombre": "Dassault Falcon 7X",
+    "Modelo": "2017",
+    "Estado": 1
+  },
+  {
+    "Id": 31,
+    "Nombre": "Dassault Falcon 900",
+    "Modelo": "2014",
+    "Estado": 1
+  },
+  {
+    "Id": 32,
+    "Nombre": "Learjet 75",
+    "Modelo": "2018",
+    "Estado": 1
+  },
+  {
+    "Id": 33,
+    "Nombre": "Learjet 45",
+    "Modelo": "2010",
+    "Estado": 1
+  },
+  {
+    "Id": 34,
+    "Nombre": "Sukhoi Superjet 100",
+    "Modelo": "2015",
+    "Estado": 1
+  },
+  {
+    "Id": 35,
+    "Nombre": "Mitsubishi SpaceJet M90",
+    "Modelo": "2021",
+    "Estado": 1
+  },
+  {
+    "Id": 36,
+    "Nombre": "COMAC C919",
+    "Modelo": "2022",
+    "Estado": 1
+  },
+  {
+    "Id": 37,
+    "Nombre": "Antonov An-148",
+    "Modelo": "2012",
+    "Estado": 1
+  },
+  {
+    "Id": 38,
+    "Nombre": "Tupolev Tu-204",
+    "Modelo": "2013",
+    "Estado": 1
+  },
+  {
+    "Id": 39,
+    "Nombre": "Ilyushin Il-96",
+    "Modelo": "2011",
+    "Estado": 1
+  },
+  {
+    "Id": 40,
+    "Nombre": "Boeing 737 MAX 8",
+    "Modelo": "2023",
+    "Estado": 1
+  },
+  {
+    "Id": 41,
+    "Nombre": "Boeing 737 MAX 10",
+    "Modelo": "2023",
+    "Estado": 1
+  },
+  {
+    "Id": 42,
+    "Nombre": "Airbus A319neo",
+    "Modelo": "2020",
+    "Estado": 1
+  },
+  {
+    "Id": 43,
+    "Nombre": "Airbus A320neo",
+    "Modelo": "2021",
+    "Estado": 1
+  },
+  {
+    "Id": 44,
+    "Nombre": "Airbus A321neo",
+    "Modelo": "2022",
+    "Estado": 1
+  },
+  {
+    "Id": 45,
+    "Nombre": "Embraer E195-E2",
+    "Modelo": "2021",
+    "Estado": 1
+  },
+  {
+    "Id": 46,
+    "Nombre": "De Havilland Dash 8",
+    "Modelo": "2013",
+    "Estado": 1
+  },
+  {
+    "Id": 47,
+    "Nombre": "Fokker 70",
+    "Modelo": "2009",
+    "Estado": 1
+  },
+  {
+    "Id": 48,
+    "Nombre": "Fokker 100",
+    "Modelo": "2008",
+    "Estado": 1
+  },
+  {
+    "Id": 49,
+    "Nombre": "Saab 340",
+    "Modelo": "2010",
+    "Estado": 1
+  },
+  {
+    "Id": 50,
+    "Nombre": "Viking Air Twin Otter",
+    "Modelo": "2016",
+    "Estado": 1
+  }
+]

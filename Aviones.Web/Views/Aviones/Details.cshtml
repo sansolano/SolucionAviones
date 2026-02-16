@@ -1,0 +1,19 @@
+﻿@model Aviones.Web.Models.AvionViewModel
+
+<h2>Detalle del Avión</h2>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Nombre</h5>
+
+        <p><strong>ID:</strong> @Model.Id</p>
+        <p><strong>Modelo:</strong> @Model.Modelo</p>
+        <p>
+            <strong>Estado:</strong>
+            @(Model.Estado == 1 ? "Activo" : "Inactivo")
+        </p>
+
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Editar</a>
+        <a asp-action="Index" class="btn btn-secondary">Volver</a>
+    </div>
+</div>

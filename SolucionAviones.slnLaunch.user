@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "Aviones.Web\\Aviones.Web.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Aviones.API\\Aviones.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

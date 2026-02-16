@@ -1,0 +1,6 @@
+@Aviones.API_HostAddress = http://localhost:5087
+
+GET {{Aviones.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

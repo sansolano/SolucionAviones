@@ -1,0 +1,32 @@
+﻿@model IEnumerable<Aviones.Web.Models.AvionViewModel>
+
+<h2>Aviones Inactivos</h2>
+
+<a asp-action="Index" class="btn btn-secondary mb-3">Volver</a>
+
+<table class="table table-bordered">
+    <thead class="table-danger">
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Modelo</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Nombre</td>
+                <td>@item.Modelo</td>
+                <td>
+                    <a asp-action="Activar" asp-route-id="@item.Id"
+                       class="btn btn-success btn-sm">
+                        Activar
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

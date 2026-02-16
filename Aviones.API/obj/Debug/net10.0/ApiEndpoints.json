@@ -1,0 +1,117 @@
+[
+  {
+    "ContainingType": "Aviones.API.Controllers.AvionesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Aviones",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aviones.API.Controllers.AvionesController",
+    "Method": "Create",
+    "RelativePath": "api/Aviones",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "avion",
+        "Type": "Aviones.API.Models.Avion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aviones.API.Controllers.AvionesController",
+    "Method": "GetById",
+    "RelativePath": "api/Aviones/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aviones.API.Controllers.AvionesController",
+    "Method": "Edit",
+    "RelativePath": "api/Aviones/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "avion",
+        "Type": "Aviones.API.Models.Avion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aviones.API.Controllers.AvionesController",
+    "Method": "Activar",
+    "RelativePath": "api/Aviones/activar/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aviones.API.Controllers.AvionesController",
+    "Method": "GetActivos",
+    "RelativePath": "api/Aviones/activos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aviones.API.Controllers.AvionesController",
+    "Method": "Inactivar",
+    "RelativePath": "api/Aviones/inactivar/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aviones.API.Controllers.AvionesController",
+    "Method": "GetInactivos",
+    "RelativePath": "api/Aviones/inactivos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
